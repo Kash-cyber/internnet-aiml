@@ -1,0 +1,16 @@
+import numpy, pandas, matplotlib, seaborn, sklearn, joblib
+
+versions = {
+    "numpy": numpy.__version__,
+    "pandas": pandas.__version__,
+    "matplotlib": matplotlib.__version__,
+    "seaborn": seaborn.__version__,
+    "scikit-learn": sklearn.__version__,
+    "joblib": joblib.__version__,
+}
+
+with open("requirements.txt", "w") as f:
+    for name, version in versions.items():
+        f.write(f"{name}=={version}\n")
+
+print(open("requirements.txt").read())
