@@ -30,3 +30,22 @@ MAE and RMSE are in units of $100,000. Random Forest performed best and is the s
 ### What I learned
 - Splitting before preprocessing avoids data leakage
 - (add one or two points of your own)
+
+
+## Task 2: Iris Flower Classification
+Identifies the iris species from four measurements (150 samples, 3 balanced classes).
+
+### Cross-validation results (5-fold, training data)
+| Model | Accuracy |
+|---|---|
+| KNN | 0.967 |
+| Decision Tree | 0.942 |
+| SVM | 0.967 |
+
+### Why KNN
+KNN tied with SVM for the best score, is simple to explain and gives a confidence value. After tuning (17 neighbours, distance weighting) it scored 0.975 in cross-validation and 96.7% on the test set.
+
+### Limitations
+The dataset is small, so differences between models are not conclusive.
+
+Files: `task2_iris.ipynb`, `iris_model.joblib`, `pairplot.png`, `confusion_matrix.png`
