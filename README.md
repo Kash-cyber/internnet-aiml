@@ -23,15 +23,6 @@ MAE and RMSE are in units of $100,000. Random Forest performed best and is the s
 - Models were compared on a single train/test split
 - Gradient Boosting was not tuned
 
-### How to run
-1. `pip install -r requirements.txt`
-2. Open `task1_house_price.ipynb` and run all cells
-
-### What I learned
-- Splitting before preprocessing avoids data leakage
-- (add one or two points of your own)
-
-
 ## Task 2: Iris Flower Classification
 Identifies the iris species from four measurements (150 samples, 3 balanced classes).
 
@@ -48,4 +39,18 @@ KNN tied with SVM for the best score, is simple to explain and gives a confidenc
 ### Limitations
 The dataset is small, so differences between models are not conclusive.
 
-Files: `task2_iris.ipynb`, `iris_model.joblib`, `pairplot.png`, `confusion_matrix.png`
+## How to Run
+1. `pip install -r requirements.txt`
+2. Open the notebook in `task1_house_price/` or `task2_iris/` and run all cells
+
+## What I Learned
+- Splitting before preprocessing avoids data leakage
+- Random Forest handled non-linear patterns better than Linear Regression
+- Cross-validation lets me compare models without using the test set
+
+
+**Kashaf Malik** | BS Software Engineering, Virtual University of Pakistan
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kash-cyber)
